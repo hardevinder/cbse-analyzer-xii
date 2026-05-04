@@ -1,0 +1,9 @@
+venv/
+cbse-env/
+__pycache__/
+*.pyc
+*.log
+uploaded_files/
+uploaded_files_backup/
+.env
+.DS_Store
